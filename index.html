@@ -33,6 +33,7 @@
     });
 
     client.on("message", (receivedTopic, payload) => {
+      console.log(payload);
       const item = document.createElement("li");
       item.textContent = new Date().toLocaleTimeString() + " — " +
         receivedTopic + ": " + payload.toString();
